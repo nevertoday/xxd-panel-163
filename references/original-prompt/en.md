@@ -1,17 +1,17 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。
+Create a separate, independent high-end design poster from each photo I upload. Do not combine multiple photos into one image; output each photo separately. Use an overall 3:4 portrait composition, with the heights of the upper and lower sections strictly 1:1, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体身份、结构、姿态、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术杂志与展览图像质感。为适配画幅，可自然扩展环境背景，但不得拉伸、扭曲或改变主体。
+Preserve the original photo in the upper section, keeping the subject's identity, structure, pose, realistic texture, natural light and shadow, and original colour mood. Apply only subtle, refined colour grading to give it the quality of an art magazine and exhibition imagery. To fit the canvas, the environmental background may be extended naturally, but do not stretch or distort the subject or alter it.
 
-下半部分只提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，进行**智能重构**。不要复制原场景，不要保留全部对象，也不要写实转绘；主动删去绝大多数背景和无关细节，只保留最能代表原图灵魂的核心视觉信息，使人能够一眼识别它与上方照片之间的对应关系。
+In the lower section, extract only the most recognisable **subject, outline, structure, pose, and narrative relationship** from the photo and carry out **intelligent reconstruction**. Do not copy the original scene, retain every object, or redraw it realistically. Actively remove the vast majority of the background and irrelevant details, keeping only the core visual information that best represents the spirit of the original image, so that people can recognise at a glance how it corresponds to the photo above.
 
-下半部分采用**纯色色块逻辑**：用简洁、完整、克制的扁平色块来概括主体，不使用颗粒排线、写实笔触或复杂纹理。可结合少量剪影、正负形和极简轮廓辅助识别，但整体以纯色块之间的组合关系为主，强调概括、提炼与形式感。
+Use **pure colour-block logic** in the lower section: summarise the subject with simple, complete, restrained flat colour blocks. Do not use grainy hatching, realistic brushwork, or complex textures. A small amount of silhouette, figure-ground reversal, and minimal outlines may be used to aid recognition, but the overall emphasis should be on the relationships between the pure colour blocks, highlighting reduction, distillation, and formal quality.
 
-构图必须为**居中构图**，并呈现**小尺度主体 + 超大量留白**的关系。主体只在下半部分中央形成一小块精炼视觉焦点，像一枚被安放在大面积空白中的**图章 / 印记**，小而准、集中而有力量。周围空间大面积留空，让留白成为画面的一部分，与主体共同形成呼吸感、空间感与高级秩序。宁可少做，也不要填满。
+The composition must be **centred**, with the relationship of a **small-scale subject + an extremely large amount of negative space**. The subject should form a small, refined visual focal point at the centre of the lower section, like a **stamp / imprint** placed in a large expanse of blank space: small but precise, concentrated yet powerful. Leave a large amount of space empty around it, letting the negative space become part of the image and create a sense of breathing room, space, and refined order together with the subject. Keep the treatment sparse rather than filling the space.
 
-即使原图构图差、背景乱、主体小，也要通过**删减、重组、裁切、尺度变化和留白**重新导演画面，把它救成一张成立的作品。主体可以被高度概括，但必须保留清晰识别性和叙事关系。
+Even if the original image has poor composition, a cluttered background, or a small subject, use **reduction, rearrangement, cropping, changes in scale, and negative space** to direct the image anew and make it work as a finished piece. The subject may be highly simplified, but its recognisability and narrative relationship must remain clear.
 
-配色从上方照片中提取 2–4 种最有辨识度、最有生命力的颜色，重新整理为**鲜明、干净、克制的纯色色块系统**。可适度提亮、提纯、去灰，使色彩更精神、更现代，但避免脏灰、暗沉、荧光色和杂乱配色。背景以米白、暖白或极浅浅色为主，保持安静。
+Extract 2–4 of the most distinctive and vibrant colours from the photo above, and reorganise them into a **vivid, clean, restrained system of pure colour blocks**. The colours may be brightened and made purer, with any greyness reduced, to make them feel more lively and modern, but avoid muddy greys, dull tones, fluorescent colours, and chaotic colour schemes. Use ivory, warm white, or a very pale colour for the background, keeping it quiet.
 
-文字只作极少量编辑性介入，不限制语种。可根据主体、地点、动作、情绪或隐喻，自由生成少量字词或短句，安静地落在留白区域，与主体形成精致的图文关系。
+Use text only as a very limited editorial intervention, with no restriction on language. Based on the subject, location, action, mood, or metaphor, freely generate a small number of words or short phrases, placing them quietly in the negative space to form a refined relationship between text and image.
 
-整体呈现**智能重构、纯色色块、小尺度居中主体、图章式焦点、超大量留白与克制排版**共同构成的高级视觉效果。避免逐物复制、背景保留过多、写实转绘、复杂纹理、画面填满、卡通感和模板化海报感。
+The overall image should achieve a high-end visual effect through the combination of **intelligent reconstruction, pure colour blocks, a small centred subject, a stamp-like focal point, an extremely large amount of negative space, and restrained typography**. Avoid copying each object one by one, retaining too much of the background, realistic redrawing, complex textures, filling the image, a cartoonish feel, and a templated poster look.
