@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 163｜Centred Flat-colour Stamp Composition
+# XXD Panel 163｜Tiny Silhouette · Simplified Flat Shapes · Cotton Dust Bag
 
 **Distils the star of your photo into a small emblem of clean flat colours, placed dead centre.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+In a space half the size of a poster, the design places one tiny patch of colour right in the centre. Vast areas of warm ivory stay empty, while most of the original background simply steps aside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A short yellow line links to the flower crate"><br><strong>A short yellow line links to the flower crate</strong><br>In the sunflower seller image, a very short yellow line sits right at the bottom. Its bright yellow matches the sunflowers in the crate exactly. That small colour link reaches up to the crate, tying the little picture and the words below into one design.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The backlit swan turns caramel orange"><br><strong>The backlit swan turns caramel orange</strong><br>In the sunset swan image, the backlight turns the swan into a mass of black. In the graphic, it becomes caramel orange. The golden lake is omitted; only a rippled reflection remains beneath the swan. With the scattered glints removed, the neck and reflection stand out clearly. Even without the lake, the orange keeps the dusk light in the picture.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt uses “stamp” as a comparison, and that sets two things in place: keep the subject small, and give it a crisp outline. Ask for the subject to sit in the centre like a little stamp. That comparison keeps the background from taking over.
+
+Copy this line:
+
+> Ivory background; extract 2 to 4 solid colours from the original image and use flat colour blocks to simplify the subject, with no textures or background details; make the subject small like a stamp and centre it, leave lots of empty space around it, and add a few tiny short lines of text below.
+
+**When to use it:** Use it even when the background is messy, as long as there's something recognisable in it: a car in front of trees, a person selling flowers from a bicycle, or a bird on a lake.
+
+**Formerly:** Centred Flat-colour Stamp Composition<br>**Keywords:** Centred layout · Flat colour blocks · Stamp-like focus · Positive and negative shapes · Vast whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 163 prompt.
 
-- **What it looks like:** The most recognisable subject is reduced to a small arrangement of solid colour blocks, sometimes helped by a silhouette, a positive-negative shape or a minimal outline, with no grain, hatching, brush strokes or complex texture. The subject is always centred, small and precise, like a stamp pressed in the middle of a wide empty page. Two to four colours from the photo are brightened and cleaned up, on an off-white, warm white or very pale ground. A few quiet words sit in the white space.
-- **Keywords:** Centred layout · Flat colour blocks · Stamp-like focus · Positive and negative shapes · Vast whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 163"
   short_description: "方寸小剪影·扁平色块概括·棉布防尘袋：用几块干净的纯色色块把照片主体压成一枚居中的小图章"
-  default_prompt: "Use $xxd-panel-163 to turn my photo into Centred Flat-colour Stamp Composition artwork."
+  default_prompt: "Use $xxd-panel-163 to turn my photo into Tiny Silhouette artwork."
